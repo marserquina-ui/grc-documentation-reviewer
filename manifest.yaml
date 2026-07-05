@@ -1,0 +1,18 @@
+# Scope map: policy -> FedRAMP baseline + 800-53 families.
+# The reviewer and the citation verifier both read scope from here;
+# changing review rigor is an edit to this file, never to the agent.
+
+controls_index: standards/controls-index.json
+
+policies:
+  access-control-policy:
+    baseline: moderate        # FedRAMP Moderate (Class C, 2026 Consolidated Rules)
+    families: [AC, IA]
+    description: >
+      Corporate access control policy. Reviewed against the Access Control
+      and Identification & Authentication families of the Moderate baseline.
+
+  # Template for the next policy domain:
+  # incident-response-plan:
+  #   baseline: moderate
+  #   families: [IR]
